@@ -80,9 +80,7 @@ export function renderDashboard(data: DashboardData) {
       <section class="topbar">
         <a class="profile-chip" href="${profileUrl}" target="_blank" rel="noreferrer" aria-label="Open ${profileName} GitHub profile">
           <img class="profile-avatar" src="${profileUrl}.png" alt="${profileName} avatar" />
-          <span>
-            <strong>${profileName}</strong>
-          </span>
+          <h1>${profileName}’s Libraries</h1>
         </a>
 
         <div class="topbar-actions">
@@ -105,7 +103,7 @@ export function renderDashboard(data: DashboardData) {
       <footer class="site-footer">
         <div class="footer-separator" aria-hidden="true"></div>
         <div class="footer-meta">
-          <p class="footer-copy">&copy; 2026 Berke &quot;Despical&quot; Akçen</p>
+          <p class="footer-copy">&copy; 2026 <a href="https://linktree.despical.dev/">Berke &quot;Despical&quot; Akçen</a></p>
           <nav class="footer-links" aria-label="Footer links">
             ${footerLinks
         .map(

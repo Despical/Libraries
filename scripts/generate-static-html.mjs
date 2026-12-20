@@ -34,8 +34,11 @@ const jsonLd = {
         "Copy-ready Maven and Gradle dependency snippets for Despical's Java Minecraft plugin libraries.",
       publisher: {
         '@type': 'Person',
-        name: 'Despical',
-        url: profileUrl,
+        '@id': 'https://linktree.despical.dev/#person',
+        name: 'Berke Akçen',
+        alternateName: 'Despical',
+        url: 'https://linktree.despical.dev/',
+        sameAs: [profileUrl],
       },
     },
     {
