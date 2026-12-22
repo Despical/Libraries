@@ -103,7 +103,7 @@ export function renderDashboard(data: DashboardData) {
       <footer class="site-footer">
         <div class="footer-separator" aria-hidden="true"></div>
         <div class="footer-meta">
-          <p class="footer-copy">&copy; 2026 <a href="https://linktree.despical.dev/">Berke &quot;Despical&quot; Akçen</a></p>
+          <p class="footer-copy">&copy; 2026 <a href="https://despical.dev/">Berke &quot;Despical&quot; Akçen</a></p>
           <nav class="footer-links" aria-label="Footer links">
             ${footerLinks
         .map(
